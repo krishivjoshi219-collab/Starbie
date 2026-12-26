@@ -227,3 +227,4 @@ then this is the arudiino ide !!!!! i just pushed the code well want to see the 
 
 ![IMG20261226184416](https://halflife.hackclub-assets.com/sessions/juuCZTVxWjBD33E1UrFKdMsSuU9pEnCH/361c800c11452a6ab8464324d9bedc77d28e4b167ccebd31924b5e0bf875803d.jpg)
 HERE IT IS A FULLY WORKING STARBIE !!!!!! :YAY: :YAY:
+yo in the finial reel i said that DHT11 is not working it was just a code glitch or something it starting working fine after i restarted the esp32 c3 so np in the board !!!
